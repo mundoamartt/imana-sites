@@ -1,0 +1,10 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/chama-que-vem/",
+      "permanent": false
+    }
+  ]
+}
